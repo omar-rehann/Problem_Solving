@@ -12,6 +12,8 @@ Replace the number with that count.
 
 Repeat until the number is a single digit, then return it
 */
+
+// 7 kata
 function singleDigit(n) {
     if (String(n).length === 1) {
         return n;
